@@ -1,0 +1,37 @@
+{
+  "title": "PipRank Open Backgammon Reference Dataset: Opening Rolls, 36-Roll Hit Probabilities, Match Equity Table & Elo Ladder",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "description": "Clean, deterministic CSV dataset of all 15 non-double backgammon opening moves, exact 36-roll dice hit probabilities (distances 1-24), Kazaross-XG2 match equity percentages (1-away to 9-away), and the K=32 Elo title ladder compiled by PipRank (https://piprank.com).",
+  "creators": [
+    {
+      "name": "PipRank Research",
+      "affiliation": "PipRank"
+    }
+  ],
+  "keywords": [
+    "backgammon",
+    "probability",
+    "game theory",
+    "match equity",
+    "elo rating",
+    "board games"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://piprank.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://piprank.com/openings",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://piprank.com/match-equity-table",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

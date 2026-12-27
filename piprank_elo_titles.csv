@@ -1,0 +1,11 @@
+title,min_elo,max_elo,k_factor,starting_elo,calculator_url
+Novice,0,999,32,1200,https://piprank.com/elo-calculator
+Club Player,1000,1199,32,1200,https://piprank.com/elo-calculator
+Class C,1200,1399,32,1200,https://piprank.com/elo-calculator
+Class B,1400,1599,32,1200,https://piprank.com/elo-calculator
+Class A,1600,1799,32,1200,https://piprank.com/elo-calculator
+Expert,1800,1999,32,1200,https://piprank.com/elo-calculator
+Candidate Master,2000,2199,32,1200,https://piprank.com/elo-calculator
+Master,2200,2399,32,1200,https://piprank.com/elo-calculator
+Grandmaster,2400,2599,32,1200,https://piprank.com/elo-calculator
+Super Grandmaster,2600,,32,1200,https://piprank.com/elo-calculator
