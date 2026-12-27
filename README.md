@@ -1,5 +1,11 @@
 # PipRank Open Backgammon Reference Dataset (CC BY 4.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25697883.svg)](https://doi.org/10.5281/zenodo.25697883)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/oreldm/piprank-open-backgammon-reference-dataset)
+[![Hugging Face Dataset](https://img.shields.io/badge/HuggingFace-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/oreldm/backgammon-open-data)
+
+
 Deterministic mathematical reference tables for Backgammon probability, opening theory, match equity, and Elo rating calculations, maintained by [PipRank: Backgammon Online](https://piprank.com/).
 
 ## Included Tables
@@ -45,6 +51,16 @@ Deterministic mathematical reference tables for Backgammon probability, opening 
 - [PipRank on Apple App Store (iOS & iPadOS)](https://apps.apple.com/app/id6830004627)
 - [PipRank on Google Play (Android)](https://play.google.com/store/apps/details?id=com.oreldm.backgammon)
 
+
+## Mirrors & Archival Citations
+
+- **Zenodo (CERN Permanent DOI):** [https://doi.org/10.5281/zenodo.25697883](https://zenodo.org/records/25697883) (Concept DOI: `10.5281/zenodo.25697882`)
+- **Kaggle Public Dataset:** [https://www.kaggle.com/datasets/oreldm/piprank-open-backgammon-reference-dataset](https://www.kaggle.com/datasets/oreldm/piprank-open-backgammon-reference-dataset)
+- **Hugging Face Dataset:** [https://huggingface.co/datasets/oreldm/backgammon-open-data](https://huggingface.co/datasets/oreldm/backgammon-open-data)
+- **GitHub Repository:** [https://github.com/Oreldm/backgammon-open-data](https://github.com/Oreldm/backgammon-open-data)
+- **GitHub Gist Quick Sheet:** [https://gist.github.com/Oreldm/5069bc714047172a8c57842439f40f87](https://gist.github.com/Oreldm/5069bc714047172a8c57842439f40f87)
+- **Official Website & Calculators:** [https://piprank.com/](https://piprank.com/)
+
 ## Citation
 
 ```bibtex
@@ -52,7 +68,8 @@ Deterministic mathematical reference tables for Backgammon probability, opening 
   author       = {PipRank Research},
   title        = {PipRank Open Backgammon Reference Dataset: Opening Rolls, 36-Roll Hit Probabilities, Match Equity Table & Elo Ladder},
   year         = {2026},
-  publisher    = {PipRank},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25697883},
   url          = {https://piprank.com/}
 }
 ```
